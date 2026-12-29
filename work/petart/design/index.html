@@ -82,8 +82,8 @@
     />
     
     <link rel='icon' href='/portfolio/favicon.ico?v=2' sizes='any' />
-    <link rel='canonical' href='/portfolio/' />    <script type="module" crossorigin src="/portfolio/assets/index-3oSCAmqC.js"></script>
-    <link rel="stylesheet" crossorigin href="/portfolio/assets/index-DXzp5b0M.css">
+    <link rel='canonical' href='/portfolio/' />    <script type="module" crossorigin src="/portfolio/assets/index-DfsyEo8T.js"></script>
+    <link rel="stylesheet" crossorigin href="/portfolio/assets/index-Cymb3tEC.css">
   </head>
 
   <body>
@@ -266,14 +266,23 @@
       >
         <defs>
           <filter id="goo">
-            <feGaussianBlur in="SourceGraphic" stdDeviation="30" result="blur" />
+            <feGaussianBlur
+              in="SourceGraphic"
+              stdDeviation="30"
+              result="blur"
+            />
             <feColorMatrix
               in="blur"
               type="matrix"
               values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 40 -20"
               result="goo"
             />
-            <feComposite in="SourceGraphic" in2="goo" operator="atop" result="finalGoo" />
+            <feComposite
+              in="SourceGraphic"
+              in2="goo"
+              operator="atop"
+              result="finalGoo"
+            />
           </filter>
         </defs>
         <g class="blobs" id="blobs-g" filter="url(#goo)"></g>
@@ -381,51 +390,604 @@
     </div>
   </div>
 </section> <section
-  class='fullscreen-section'
-  id='work'
-  data-title='Work — Featured Projects | Katja Turnsek'
-  data-description='Selected case studies across web development, interaction design, and branding by front-end developer & designer Katja Turnsek.'
+  class="fullscreen-section"
+  id="work"
+  data-title="Work — Featured Projects | Katja Turnsek"
+  data-description="Selected case studies across product design, front-end development, interaction design, and branding by front-end developer & designer Katja Turnsek."
 >
-  <div class='rows'>
-    <div class='row'>
+  <div class="rows">
+    <div class="row">
       <h1>Work - Featured Projects</h1>
       <h2>Digital &amp; Visual Creations</h2>
     </div>
 
-    <!-- Web Development -->
-    <section class='work-category' aria-labelledby='web-development-heading'>
-      <div class='section-label-left'>
-        <h3 id='web-development-heading'>1. Web Development</h3>
+    <!-- UX & Product Design -->
+    <section class="work-category" aria-labelledby="ux-design-heading">
+      <div class="section-label-left">
+        <h3 id="ux-design-heading">1. UX &amp; Product Design</h3>
       </div>
-      <div class='work-columns' id='dev-cards'></div>
+      <div class="work-columns" id="ux-cards"></div>
+    </section>
+
+    <!-- Web Development -->
+    <section class="work-category" aria-labelledby="web-development-heading">
+      <div class="section-label-left">
+        <h3 id="web-development-heading">2. Front-End Development</h3>
+      </div>
+      <div class="work-columns" id="dev-cards"></div>
     </section>
 
     <!-- Web & Interaction Design -->
-    <section class='work-category' aria-labelledby='interaction-design-heading'>
-      <div class='section-label-right'>
-        <h3 id='interaction-design-heading'>2. Web &amp; Interaction Design</h3>
+    <section class="work-category" aria-labelledby="interaction-design-heading">
+      <div class="section-label-right">
+        <h3 id="interaction-design-heading">3. UI &amp; Interaction Design</h3>
       </div>
-      <div class='work-columns' id='design-cards'></div>
+      <div class="work-columns" id="design-cards"></div>
     </section>
 
     <!-- Graphic Design -->
-    <section class='work-category' aria-labelledby='graphic-design-heading'>
-      <div class='section-label-left'>
-        <h3 id='graphic-design-heading'>3. Graphic Design</h3>
+    <section class="work-category" aria-labelledby="graphic-design-heading">
+      <div class="section-label-left">
+        <h3 id="graphic-design-heading">4. Graphic Design</h3>
       </div>
-      <div class='work-columns' id='logo-cards'></div>
+      <div class="work-columns" id="logo-cards"></div>
     </section>
 
+    <div class="back-to-work-container">
+      <a
+        href="/portfolio/"
+        class="label-link back-to-work-label"
+        data-back
+        data-back-fallback="/portfolio/"
+        aria-label="Go back"
+      >
+        <svg class="icon icon-18 arrow-icon" aria-hidden="true"><use
+            href="#i-arrow-left"
+          /></svg>
+        <span class="label-text">Back to Home</span>
+      </a>
+    </div>
+  </div>
+</section> <section
+  id="case-atelier-ux"
+  class="fullscreen-section case-study-section"
+  data-title="Case Study: Portrait Atelier — UX &amp; Product Design | Katja Turnsek"
+  data-description="A guided consultation that helps portrait clients make informed creative decisions before enquiring."
+  data-case="atelier-ux"
+  aria-labelledby="case-atelier-ux-title"
+>
+  <div class="rows">
+    <div class="row">
+      <div class="case-study-header">
+        <p class="case-eyebrow">UX &amp; Product Design</p>
+        <h1 id="case-atelier-ux-title">Portrait Atelier</h1>
+        <p class="case-subtitle">A guided consultation that helps portrait
+          clients make informed creative decisions before enquiring.</p>
+        <dl class="case-summary" aria-label="Project summary">
+          <div><dt>Role</dt><dd>Independent product designer &amp; developer</dd></div>
+          <div><dt>Scope</dt><dd>Commercial product for Pet Art with Heart</dd></div>
+          <div><dt>Status</dt><dd>Live, ongoing</dd></div>
+          <div><dt>Tools</dt><dd>Figma, TypeScript, Konva, Supabase</dd></div>
+          <div><dt>Outcome</dt><dd>Guided portrait enquiry</dd></div>
+        </dl>
+        <div class="tech-demo-wrapper case-demo-wrapper"><div
+            class="demo-links"
+            data-auto="demo"
+            data-case="atelier-ux"
+          ></div></div>
+        <nav
+          class="project-switcher"
+          aria-label="Portrait Atelier sections"
+          data-auto="switcher"
+          data-case="atelier-ux"
+        ></nav>
+      </div>
+    </div>
+    <div class="row">
+      <h2 class="case-section-heading">The brief</h2>
+      <p>Years of working with portrait customers revealed recurring questions
+        about suitable photographs, canvas sizes, composition and how a painting
+        would look in their home. I designed Portrait Atelier to translate those
+        decisions into a guided, visual consultation that reduces uncertainty
+        before an enquiry.</p>
+    </div>
+    <div class="row">
+      <div class="case-study-series">
+        <div class="case-study-pair">
+          <article class="case-study-block">
+            <h2>Challenge</h2>
+            <p>Clients often know they want a portrait, but not how to translate
+            their preferences into a workable commission brief. Complex creative
+            options can overwhelm them, while the artist still needs accurate
+            references and enough context to assess the request.</p>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/atelier-room-desktop-600.webp" data-src="atelier-room-desktop-600.webp" data-path="assets/images" width="600" height="411" loading="lazy" decoding="async" alt="A framed portrait shown in a living room" />
+            <figcaption class="case-caption">Seeing how a portrait will fit into a home</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--reverse">
+          <article class="case-study-block">
+            <h2>Key decisions</h2>
+            <ul>
+            <li>Organised decisions into small, progressive steps rather than
+              presenting a full studio at once.</li>
+            <li>Made the canvas-size choice visual, including a comparison of
+              sizes and an immediate preview.</li>
+            <li>Used optional room and frame previews to support confident
+              choices without requiring them.</li>
+            <li>Kept the enquiry as the goal, rather than treating a mockup as a
+              promise of the final painting.</li>
+          </ul>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/atelier-canvas-desktop-600.webp" data-src="atelier-canvas-desktop-600.webp" data-path="assets/images" width="600" height="408" loading="lazy" decoding="async" alt="Canvas sizes and multi-pet composition" />
+            <figcaption class="case-caption">Canvas choices and an immediate composition preview</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--section">
+          <article class="case-study-block">
+            <h2>Progressive visual guidance</h2>
+            <p>I wanted visitors to explore without committing to an enquiry. They can start with an example, compare sizes and see the portrait in a room before deciding whether to send their own references.</p>
+          </article>
+          <figure class="case-study-item">
+            <div class="case-screen-group case-screen-group--3">
+              <img class="thumb" src="/portfolio/assets/images/atelier-home-mobile-600.webp" data-src="atelier-home-mobile-600.webp" data-path="assets/images" width="600" height="1200" loading="lazy" decoding="async" alt="Welcome and introduction" />
+              <img class="thumb" src="/portfolio/assets/images/atelier-canvas-mobile-600.webp" data-src="atelier-canvas-mobile-600.webp" data-path="assets/images" width="600" height="1178" loading="lazy" decoding="async" alt="Canvas size and composition options" />
+              <img class="thumb" src="/portfolio/assets/images/atelier-room-mobile-600.webp" data-src="atelier-room-mobile-600.webp" data-path="assets/images" width="600" height="1194" loading="lazy" decoding="async" alt="Room preview" />
+            </div>
+            <figcaption class="case-caption">Three stages of the mobile consultation</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div class="row case-outcome">
+      <h2 class="case-section-heading">What comes next</h2>
+      <p>I regularly answer questions about size, composition and framing by email. Now customers can explore those choices before contacting me, and I still have the final conversation with them as the artist. The Atelier is live; I want to see which steps customers find helpful and where they still need my advice.</p>
+    </div>
+    <div class="back-to-work-container">
+      <a
+        href="/portfolio/#work"
+        class="label-link back-to-work-label"
+        data-back
+        data-back-fallback="/portfolio/#work"
+        aria-label="Back to Work"
+      >
+        <svg class="icon icon-18 arrow-icon" aria-hidden="true"><use
+            href="#i-arrow-left"
+          /></svg>
+        <span class="label-text">Back to Work</span>
+      </a>
+    </div>
+  </div>
+</section> <section
+  id="case-atelier"
+  class="fullscreen-section case-study-section"
+  data-title="Case Study: Portrait Atelier — Front-End Development | Katja Turnsek"
+  data-description="A live, responsive portrait consultation with interactive previews and a secure enquiry workflow."
+  data-case="atelier"
+  aria-labelledby="case-atelier-title"
+>
+  <div class="rows">
+    <div class="row">
+      <div class="case-study-header">
+        <p class="case-eyebrow">Front-End Development</p>
+        <h1 id="case-atelier-title">Portrait Atelier</h1>
+        <p class="case-subtitle">A live, responsive portrait consultation with
+          interactive previews and a secure enquiry workflow.</p>
+        <dl class="case-summary" aria-label="Project summary">
+          <div><dt>Role</dt><dd>Product designer &amp; front-end developer</dd></div>
+          <div><dt>Scope</dt><dd>Independent commercial application</dd></div>
+          <div><dt>Status</dt><dd>Live, ongoing</dd></div>
+          <div><dt>Tools</dt><dd>Vite, TypeScript, Konva, Supabase</dd></div>
+          <div><dt>Outcome</dt><dd>End-to-end interactive enquiry</dd></div>
+        </dl>
+        <div class="tech-demo-wrapper case-demo-wrapper"><div
+            class="demo-links"
+            data-auto="demo"
+            data-case="atelier"
+          ></div></div>
+        <nav
+          class="project-switcher"
+          aria-label="Portrait Atelier sections"
+          data-auto="switcher"
+          data-case="atelier"
+        ></nav>
+      </div>
+    </div>
+    <div class="row">
+      <h2 class="case-section-heading">The brief</h2>
+      <p>I developed Portrait Atelier to extend the Pet Art with Heart website
+        with a working digital consultation. It supports customer reference
+        photos, canvas choices, visual composition, framing and room previews
+        before a structured enquiry.</p>
+    </div>
+    <div class="row">
+      <div class="case-study-series">
+        <div class="case-study-pair">
+          <article class="case-study-block">
+            <h2>Challenge</h2>
+            <p>The implementation needed to handle image uploads, responsive
+            canvas scaling, optional visualisations, state persistence and a
+            reliable hand-off to the enquiry backend without exposing customer
+            reference files publicly.</p>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/atelier-canvas-desktop-600.webp" data-src="atelier-canvas-desktop-600.webp" data-path="assets/images" width="600" height="408" loading="lazy" decoding="async" alt="Interactive multi-pet canvas on desktop" />
+            <figcaption class="case-caption">Interactive canvas and custom size controls</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--reverse">
+          <article class="case-study-block">
+            <h2>Key decisions</h2>
+            <ul>
+            <li>Built modular TypeScript components and state handling for the
+              multi-step workflow.</li>
+            <li>Used Konva for interactive canvas previews and composition, with
+              responsive scaling for different devices.</li>
+            <li>Used Supabase private storage, database records and Edge
+              Functions for a controlled reference upload and submission
+              workflow.</li>
+            <li>Implemented validation, user feedback, session persistence and
+              consent-aware analytics.</li>
+          </ul>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/atelier-background-desktop-600.webp" data-src="atelier-background-desktop-600.webp" data-path="assets/images" width="600" height="408" loading="lazy" decoding="async" alt="Background selection and interactive preview" />
+            <figcaption class="case-caption">Background controls and live composition</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--section">
+          <article class="case-study-block">
+            <h2>Interactive image customisation</h2>
+            <p>Moving between steps had to preserve the customer’s choices and the layout of the composition. The preview also had to scale with the available space without changing the underlying arrangement.</p>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/atelier-frames-desktop-600.webp" data-src="atelier-frames-desktop-600.webp" data-path="assets/images" width="600" height="410" loading="lazy" decoding="async" alt="Frame selection and preview" />
+            <figcaption class="case-caption">Frame selection uses the same composition</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div class="row case-outcome">
+      <h2 class="case-section-heading">From prototype to live application</h2>
+      <p>The enquiry process is now working on my live website, from uploading reference photographs to receiving the enquiry in my inbox. Managing the image state and coordinating the uploads with the backend were important parts of getting it there. I can now test the application with real customers and improve it as they use it.</p>
+    </div>
+    <div class="back-to-work-container">
+      <a
+        href="/portfolio/#work"
+        class="label-link back-to-work-label"
+        data-back
+        data-back-fallback="/portfolio/#work"
+        aria-label="Back to Work"
+      >
+        <svg class="icon icon-18 arrow-icon" aria-hidden="true"><use
+            href="#i-arrow-left"
+          /></svg>
+        <span class="label-text">Back to Work</span>
+      </a>
+    </div>
+  </div>
+</section> <section
+  id="case-atelier-design"
+  class="fullscreen-section case-study-section"
+  data-title="Case Study: Portrait Atelier — UI &amp; Interaction Design | Katja Turnsek"
+  data-description="A calm, premium digital studio that makes complex choices feel approachable."
+  data-case="atelier-design"
+  aria-labelledby="case-atelier-design-title"
+>
+  <div class="rows">
+    <div class="row">
+      <div class="case-study-header">
+        <p class="case-eyebrow">UI &amp; Interaction Design</p>
+        <h1 id="case-atelier-design-title">Portrait Atelier</h1>
+        <p class="case-subtitle">A calm, premium digital studio that makes
+          complex choices feel approachable.</p>
+        <dl class="case-summary" aria-label="Project summary">
+          <div><dt>Role</dt><dd>UI and interaction designer</dd></div>
+          <div><dt>Scope</dt><dd>Responsive commercial experience</dd></div>
+          <div><dt>Status</dt><dd>Live, ongoing</dd></div>
+          <div><dt>Tools</dt><dd>Figma, design system, prototyping</dd></div>
+          <div><dt>Outcome</dt><dd>Responsive consultation UI</dd></div>
+        </dl>
+        <div class="tech-demo-wrapper case-demo-wrapper"><div
+            class="demo-links"
+            data-auto="demo"
+            data-case="atelier-design"
+          ></div></div>
+        <nav
+          class="project-switcher"
+          aria-label="Portrait Atelier sections"
+          data-auto="switcher"
+          data-case="atelier-design"
+        ></nav>
+      </div>
+    </div>
+    <div class="row">
+      <h2 class="case-section-heading">The brief</h2>
+      <p>The experience needed to feel like a personal artist consultation, with
+        an identity consistent with Pet Art with Heart while remaining practical
+        and intuitive across desktop and mobile.</p>
+    </div>
+    <div class="row">
+      <div class="case-study-series">
+        <div class="case-study-pair">
+          <article class="case-study-block">
+            <h2>Challenge</h2>
+            <p>The interface contains multiple steps and interactive image tools.
+            I needed to minimise cognitive load and provide progress and
+            feedback without distracting from the customer’s own photograph.</p>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/atelier-home-desktop-600.webp" data-src="atelier-home-desktop-600.webp" data-path="assets/images" width="600" height="407" loading="lazy" decoding="async" alt="Portrait Atelier welcome screen" />
+            <figcaption class="case-caption">A welcome screen that introduces the consultation</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--reverse">
+          <article class="case-study-block">
+            <h2>Key decisions</h2>
+            <ul>
+            <li>Used a restrained serif and sans-serif typography pairing,
+              understated olive accents and consistent outline icons.</li>
+            <li>Created a step-based navigation system and clear visual
+              hierarchy with the current step emphasised.</li>
+            <li>Designed responsive layouts that keep previews and primary
+              actions accessible on smaller screens.</li>
+            <li>Made optional creative features progressively available, rather
+              than forcing every choice on the user.</li>
+          </ul>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/atelier-frames-desktop-600.webp" data-src="atelier-frames-desktop-600.webp" data-path="assets/images" width="600" height="410" loading="lazy" decoding="async" alt="Frame options in the desktop interface" />
+            <figcaption class="case-caption">Typography, spacing and visual frame choices</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--section">
+          <article class="case-study-block">
+            <h2>Responsive interaction</h2>
+            <p>On mobile I separate the preview from the controls and keep the current step clear. Customers should be able to focus on one choice at a time without losing their place.</p>
+          </article>
+          <figure class="case-study-item">
+            <div class="case-screen-group case-screen-group--2">
+              <img class="thumb" src="/portfolio/assets/images/atelier-background-mobile-600.webp" data-src="atelier-background-mobile-600.webp" data-path="assets/images" width="600" height="1169" loading="lazy" decoding="async" alt="Background selection on mobile" />
+              <img class="thumb" src="/portfolio/assets/images/atelier-frames-mobile-600.webp" data-src="atelier-frames-mobile-600.webp" data-path="assets/images" width="600" height="1157" loading="lazy" decoding="async" alt="Frame selection on mobile" />
+            </div>
+            <figcaption class="case-caption">Background and framing on smaller screens</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div class="row case-outcome">
+      <h2 class="case-section-heading">The finished interface</h2>
+      <p>I wanted the Atelier to feel like an extension of my painting studio, not an ordinary online shop. The artwork takes centre stage, with quiet colours, clear labels and a consistent set of controls. It was rewarding to carry that idea from the Figma wireframes into a working product.</p>
+    </div>
+    <div class="back-to-work-container">
+      <a
+        href="/portfolio/#work"
+        class="label-link back-to-work-label"
+        data-back
+        data-back-fallback="/portfolio/#work"
+        aria-label="Back to Work"
+      >
+        <svg class="icon icon-18 arrow-icon" aria-hidden="true"><use
+            href="#i-arrow-left"
+          /></svg>
+        <span class="label-text">Back to Work</span>
+      </a>
+    </div>
+  </div>
+</section> <section
+  id='case-ykb'
+  class='fullscreen-section case-study-section'
+  data-title='Case Study: YKB Learning Companion — UX &amp; Product Design | Katja Turnsek'
+  data-description='A research-led learning concept for Swedish professional driver students, built around guided practice and independent problem-solving.'
+  data-case='ykb'
+  aria-labelledby='case-ykb-title'
+>
+  <div class='rows'>
+    <div class='row'>
+      <div class='case-study-header'>
+        <p class='case-eyebrow'>UX &amp; Product Design</p>
+        <h1 id='case-ykb-title'>YKB Learning Companion</h1>
+        <p class='case-subtitle'>A research-led learning concept for Swedish professional driver
+          students, built around guided practice and independent problem-solving.</p>
+        <dl class='case-summary' aria-label='Project summary'>
+          <div><dt>Role</dt><dd>Individual UX designer &amp; prototyper</dd></div>
+          <div><dt>Scope</dt><dd>Noroff UX Design course project</dd></div>
+          <div><dt>Status</dt><dd>Tested prototype; iteration proposed</dd></div>
+          <div><dt>Tools</dt><dd>Interviews, FigJam, Figma, HTML/CSS/JS</dd></div>
+          <div><dt>Outcome</dt><dd>Visual Math Wizard</dd></div>
+        </dl>
+        <div class='tech-demo-wrapper case-demo-wrapper'><div
+            class='demo-links'
+            data-auto='demo'
+            data-case='ykb'
+          ></div></div>
+      </div>
+    </div>
+    <div class='row'>
+      <h2 class='case-section-heading'>The brief</h2>
+      <p>I investigated how Swedish YKB students experience dense theory, rules and
+        calculation-heavy content. My prior experience in truck-driver education informed the
+        initial questions, which I then explored through three learner interviews and secondary
+        research.</p>
+    </div>
+    <div class="row">
+      <div class="case-study-series">
+        <div class="case-study-pair">
+          <article class="case-study-block">
+            <h2>Research and persona</h2>
+            <p>Three learner interviews and secondary research helped me identify six recurring insights. I used those findings to create Johan, a composite persona representing common learning needs. His name, age and image are illustrative.</p>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/ykb-persona-600.webp" data-src="ykb-persona-600.webp" data-path="assets/images" width="600" height="338" loading="lazy" decoding="async" alt="Research-based composite persona Johan, with goals, frustrations and needs" />
+            <figcaption class="case-caption">Johan, a research-based composite persona</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--reverse">
+          <article class="case-study-block">
+            <h2>Challenge</h2>
+            <p>Research identified information overload, difficulty with calculations and feedback
+            that gives answers without explaining the reasoning. The design needed to complement
+            teachers and official sources rather than replace them, especially for safety-critical
+            topics.</p>
+          </article>
+          <figure class="case-study-item">
+            <div class="case-screen-group case-screen-group--2">
+              <img class="thumb" src="/portfolio/assets/images/ykb-values-600.webp" data-src="ykb-values-600.webp" data-path="assets/images" width="600" height="1299" loading="lazy" decoding="async" alt="Identify the relevant values" />
+              <img class="thumb" src="/portfolio/assets/images/ykb-method-600.webp" data-src="ykb-method-600.webp" data-path="assets/images" width="600" height="1296" loading="lazy" decoding="async" alt="Choose the calculation method" />
+            </div>
+            <figcaption class="case-caption">The guided example breaks a calculation into smaller tasks</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--section">
+          <article class="case-study-block">
+            <h2>Key decisions</h2>
+            <ul>
+            <li>Synthesised interview and secondary evidence into six insights and a research-based
+              composite persona, Johan.</li>
+            <li>Explored alternative concepts through ideation and selected the Visual Math Wizard.</li>
+            <li>Designed guided steps for finding relevant values, choosing an operation, reviewing
+              why it works and solving a new example independently.</li>
+            <li>Built an interactive browser prototype with numerical entry, validation, hints and
+              recovery from errors instead of relying on a static click-through.</li>
+          </ul>
+          </article>
+          <figure class="case-study-item">
+            <div class="case-screen-group case-screen-group--2">
+              <img class="thumb" src="/portfolio/assets/images/ykb-feedback-600.webp" data-src="ykb-feedback-600.webp" data-path="assets/images" width="600" height="1296" loading="lazy" decoding="async" alt="Explanation of why the calculation works" />
+              <img class="thumb" src="/portfolio/assets/images/ykb-practice-600.webp" data-src="ykb-practice-600.webp" data-path="assets/images" width="600" height="1283" loading="lazy" decoding="async" alt="Apply the method independently" />
+            </div>
+            <figcaption class="case-caption">From guided reasoning to independent practice</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--reverse">
+          <article class="case-study-block">
+            <h2>Improving the wording</h2>
+            <p>One participant interpreted the button after the worked example as another guided exercise. I proposed changing “Try a similar example” to “Your turn to try!” so the move to independent practice would be clearer.</p>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/ykb-iteration-600.webp" data-src="ykb-iteration-600.webp" data-path="assets/images" width="600" height="608" loading="lazy" decoding="async" alt="Original and proposed button wording shown side by side" />
+            <figcaption class="case-caption">Before and proposed after, from the usability report</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div class='row case-outcome'>
+      <h2 class='case-section-heading'>What I learned from testing</h2>
+      <p>Both participants completed the guided and independent exercises. One deliberately entered a wrong answer to see what happened, and recovered using the feedback. The unclear button taught me how much difference a few words can make. I would test the revised wording next; two usability sessions are not enough to establish whether the tool improves learning.</p>
+    </div>
     <div class='back-to-work-container'>
       <a
-        href='/portfolio/'
+        href='/portfolio/#work'
         class='label-link back-to-work-label'
         data-back
-        data-back-fallback='/portfolio/'
-        aria-label='Go back'
+        data-back-fallback='/portfolio/#work'
+        aria-label='Back to Work'
       >
         <svg class='icon icon-18 arrow-icon' aria-hidden='true'><use href='#i-arrow-left' /></svg>
-        <span class='label-text'>Back to Home</span>
+        <span class='label-text'>Back to Work</span>
+      </a>
+    </div>
+  </div>
+</section> <section
+  id='case-securestep'
+  class='fullscreen-section case-study-section'
+  data-title='Case Study: SecureStep — UX &amp; Product Design | Katja Turnsek'
+  data-description='A mobile-first cybersecurity guidance prototype that helps small businesses identify a practical next step.'
+  data-case='securestep'
+  aria-labelledby='case-securestep-title'
+>
+  <div class='rows'>
+    <div class='row'>
+      <div class='case-study-header'>
+        <p class='case-eyebrow'>UX &amp; Product Design</p>
+        <h1 id='case-securestep-title'>SecureStep</h1>
+        <p class='case-subtitle'>A mobile-first cybersecurity guidance prototype that helps small
+          businesses identify a practical next step.</p>
+        <dl class='case-summary' aria-label='Project summary'>
+          <div><dt>Role</dt><dd>Individual UX designer &amp; prototyper</dd></div>
+          <div><dt>Scope</dt><dd>Noroff UX Design semester assignment</dd></div>
+          <div><dt>Status</dt><dd>V1 tested; V2 revised, not retested</dd></div>
+          <div><dt>Tools</dt><dd>Interviews, FigJam, HTML/CSS/JS</dd></div>
+          <div><dt>Outcome</dt><dd>Guided self-assessment &amp; action plan</dd></div>
+        </dl>
+        <div class='tech-demo-wrapper case-demo-wrapper'><div
+            class='demo-links'
+            data-auto='demo'
+            data-case='securestep'
+          ></div></div>
+      </div>
+    </div>
+    <div class='row'>
+      <h2 class='case-section-heading'>The brief</h2>
+      <p>I researched how small Swedish businesses without dedicated cybersecurity staff approach
+        everyday security, seek help and decide which actions to take. Three semi-structured
+        interviews and secondary research informed a focused digital guidance concept.</p>
+    </div>
+    <div class="row">
+      <div class="case-study-series">
+        <div class="case-study-pair">
+          <article class="case-study-block">
+            <h2>Challenge</h2>
+            <p>Security guidance can feel technical and overwhelming. Participants had different
+            starting points, levels of knowledge and attitudes to AI. The experience needed to avoid
+            false reassurance while making recommendations understandable and actionable.</p>
+          </article>
+          <figure class="case-study-item">
+            <div class="case-screen-group case-screen-group--3">
+              <img class="thumb" src="/portfolio/assets/images/secure-check-600.webp" data-src="secure-check-600.webp" data-path="assets/images" width="600" height="1298" loading="lazy" decoding="async" alt="Security self-assessment question" />
+              <img class="thumb" src="/portfolio/assets/images/secure-plan-600.webp" data-src="secure-plan-600.webp" data-path="assets/images" width="600" height="1460" loading="lazy" decoding="async" alt="Personalised action plan" />
+              <img class="thumb" src="/portfolio/assets/images/secure-detail-600.webp" data-src="secure-detail-600.webp" data-path="assets/images" width="600" height="1889" loading="lazy" decoding="async" alt="Practical instructions for the recommended action" />
+            </div>
+            <figcaption class="case-caption">Revised prototype: assessment, action plan and instructions</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--reverse">
+          <article class="case-study-block">
+            <h2>Interaction flow</h2>
+            <p>I mapped two branching flows to help users discover what they need to do and understand how to do it. Users can review answers, skip the optional AI feature and access guidance without it.</p>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/secure-flow-600.webp" data-src="secure-flow-600.webp" data-path="assets/images" width="600" height="529" loading="lazy" decoding="async" alt="Original branching user-flow diagrams" />
+            <figcaption class="case-caption">The original branching flows</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--section">
+          <article class="case-study-block">
+            <h2>Key decisions</h2>
+            <ul>
+            <li>Designed a short, four-question self-assessment with an explicit “I don’t know”
+              option.</li>
+            <li>Used rule-based recommendations that adapt to reported practices, with a clear
+              starting action and practical instructions.</li>
+            <li>Kept the simulated AI explanation optional; users can complete the standard flow
+              without AI.</li>
+            <li>Made sources and limitations visible and retained user control with back navigation
+              and answer editing.</li>
+          </ul>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/secure-iteration-600.webp" data-src="secure-iteration-600.webp" data-path="assets/images" width="600" height="646" loading="lazy" decoding="async" alt="Original and revised action-plan and detail layouts" />
+            <figcaption class="case-caption">Changes to the action plan and guidance after testing</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div class='row case-outcome'>
+      <h2 class='case-section-heading'>What I learned from testing</h2>
+      <p>All three returning participants reached the action plan, two opened the instructions and one tried the optional AI feature. I could see where they navigated, but I did not have enough responses to know whether they understood the advice. I changed the button hierarchy, selected-answer feedback and mobile spacing in V2. I would test the revised flow before drawing conclusions about its usefulness.</p>
+    </div>
+    <div class='back-to-work-container'>
+      <a
+        href='/portfolio/#work'
+        class='label-link back-to-work-label'
+        data-back
+        data-back-fallback='/portfolio/#work'
+        aria-label='Back to Work'
+      >
+        <svg class='icon icon-18 arrow-icon' aria-hidden='true'><use href='#i-arrow-left' /></svg>
+        <span class='label-text'>Back to Work</span>
       </a>
     </div>
   </div>
@@ -570,17 +1132,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        Luma Stays received a
-        <strong>Grade A</strong>
-        and delivers complete customer and venue-manager journeys in one responsive React
-        application. Building it gave me solid experience with authentication, role-based access,
-        routed views, API mutations, and state that changes across several parts of an interface. It
-        also confirmed something I care about in my work: complex functionality does not need to
-        look complex. Good structure and clear feedback can keep a demanding booking flow calm and
-        easy to follow.
-      </p>
+      <h2 class='case-section-heading'>The finished application</h2>
+      <p>Luma Stays received a <strong>Grade A</strong>. Both customers and venue managers can complete their main tasks in the same React application. Getting bookings, authentication and API updates to work together was a rewarding challenge. I wanted all that functionality to feel simple to use.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -738,14 +1291,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The finished project covers the full shopping flow in a responsive React and TypeScript
-        application. It gave me practical experience with typed API responses, shared state, routed
-        views, reusable components, and values derived from changing cart data. It also sharpened my
-        view of feedback in interface design. A blank search result or an unclear total may look
-        like a small problem, but both can make a working shop feel unreliable.
-      </p>
+      <h2 class='case-section-heading'>The finished shop</h2>
+      <p>The shop now covers product search, the cart and checkout on desktop and mobile. Working with React and TypeScript made me pay closer attention to how changing cart data affects totals and other parts of the interface. A clear empty search result or cart total matters just as much as the code behind it.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -764,170 +1311,101 @@
     </div>
   </div>
 </section> <section
-  id='case-petart'
-  class='fullscreen-section case-study-section'
-  data-title='Case Study: Pet Art With Heart — Web Development | Katja Turnsek'
-  data-description='Real-world artist website case study focused on responsive front-end development, artwork-led presentation, performance, accessibility, and search visibility.'
-  data-case='petart'
-  aria-labelledby='case-petart-title'
+  id="case-petart"
+  class="fullscreen-section case-study-section"
+  data-title="Case Study: Pet Art with Heart — Front-End Development | Katja Turnsek"
+  data-description="A live multilingual commercial website that connects portrait customers with a guided commission journey."
+  data-case="petart"
+  aria-labelledby="case-petart-title"
 >
-  <div class='rows'>
-    <div class='row'>
-      <div class='case-study-header'>
-        <p class='case-eyebrow'>Web Development</p>
-        <h1 id='case-petart-title'>Pet Art With Heart</h1>
-        <p class='case-subtitle'>
-          A responsive business website for discovering and commissioning hand-painted pet
-          portraits.
-        </p>
-
-        <dl class='case-summary' aria-label='Project summary'>
-          <div>
-            <dt>Role</dt>
-            <dd>Brand, UX/UI, content, and front-end development</dd>
-          </div>
-          <div>
-            <dt>Scope</dt>
-            <dd>Independent real-world business site</dd>
-          </div>
-          <div>
-            <dt>Status</dt>
-            <dd>Ongoing</dd>
-          </div>
-          <div>
-            <dt>Tools</dt>
-            <dd>HTML, CSS, responsive images</dd>
-          </div>
-          <div>
-            <dt>Outcome</dt>
-            <dd>Live commission portfolio</dd>
-          </div>
+  <div class="rows">
+    <div class="row">
+      <div class="case-study-header">
+        <p class="case-eyebrow">Front-End Development</p>
+        <h1 id="case-petart-title">Pet Art with Heart</h1>
+        <p class="case-subtitle">A live multilingual commercial website that
+          connects portrait customers with a guided commission journey.</p>
+        <dl class="case-summary" aria-label="Project summary">
+          <div><dt>Role</dt><dd>Brand, UX/UI &amp; front-end development</dd></div>
+          <div><dt>Scope</dt><dd>Independent commercial website</dd></div>
+          <div><dt>Status</dt><dd>Live, ongoing</dd></div>
+          <div><dt>Tools</dt><dd>HTML, CSS, JavaScript, GA4</dd></div>
+          <div><dt>Outcome</dt><dd>Commission enquiries</dd></div>
         </dl>
-
-        <div class='tech-demo-wrapper case-demo-wrapper'>
-          <div class='demo-links' data-auto='demo' data-case='petart'></div>
-        </div>
-
+        <div class="tech-demo-wrapper case-demo-wrapper"><div
+            class="demo-links"
+            data-auto="demo"
+            data-case="petart"
+          ></div></div>
         <nav
-          class='project-switcher'
-          aria-label='Pet Art With Heart sections'
-          data-auto='switcher'
-          data-case='petart'
+          class="project-switcher"
+          aria-label="Pet Art with Heart sections"
+          data-auto="switcher"
+          data-case="petart"
         ></nav>
       </div>
     </div>
-
-    <div class='row'>
-      <h2 class='case-section-heading'>The brief</h2>
-      <p>
-        Pet Art With Heart needed to work as both an art portfolio and a practical business website.
-        Visitors should be able to understand the style of the portraits, learn what a commission
-        involves, and find a clear way to make contact. The artwork had to lead the experience, but
-        not at the expense of useful information or straightforward navigation.
-      </p>
+    <div class="row">
+      <h2 class="case-section-heading">The brief</h2>
+      <p>Pet Art with Heart is my established fine-art portrait business. I
+        redesigned and maintain the website to help clients discover my work,
+        understand the commissioning process, find relevant price and service
+        information and make an enquiry.</p>
     </div>
-
-    <div class='row'>
-      <div class='case-study-grid'>
-        <article class='case-study-block case-study-block--challenge'>
-          <h2>Challenge</h2>
-          <p>
-            Detailed paintings need large, high-quality images to be appreciated properly. Those
-            same images can make a page slow, especially on mobile. I had to balance visual quality
-            with loading performance while building enough trust around a personal service. The site
-            could not rely on the artwork alone; visitors also needed to know who was behind it,
-            what they could order, and how to continue.
-          </p>
-          <ul>
-            <li>Give the portraits visual priority without hiding essential service information</li>
-            <li>Deliver detailed artwork efficiently across different screen sizes</li>
-            <li>Create a direct path from discovering the work to asking about a commission</li>
+    <div class="row">
+      <div class="case-study-series">
+        <div class="case-study-pair">
+          <article class="case-study-block">
+            <h2>Challenge</h2>
+            <p>Large, detailed art images must retain visual quality while loading
+            efficiently. The information architecture must also work across
+            different languages, species-specific galleries and customer
+            decision points without losing a premium, personal tone.</p>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/petart-new-home-desktop-600.webp" data-src="petart-new-home-desktop-600.webp" data-path="assets/images" width="600" height="401" loading="lazy" decoding="async" alt="Current Pet Art with Heart homepage" />
+            <figcaption class="case-caption">The current commercial homepage</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--reverse">
+          <article class="case-study-block">
+            <h2>Key decisions</h2>
+            <ul>
+            <li>Introduced clearer service and gallery navigation, portrait
+              categories and a more direct enquiry journey.</li>
+            <li>Used semantic structure, responsive images, lazy loading,
+              descriptive metadata and a sitemap to support accessibility,
+              performance and search visibility.</li>
+            <li>Integrated the Studio Journal to answer common commission
+              questions through relevant content and internal links.</li>
+            <li>Implemented consent-aware GA4 analytics and enquiry-event
+              tracking, with the live Portrait Atelier consultation connected to
+              the website.</li>
           </ul>
-        </article>
-
-        <figure class='case-study-item case-study-media--desktop'>
-          <img
-            class='thumb'
-            src='/portfolio/assets/images/site-petart-600.webp'
-            data-src='site-petart-600.webp'
-            data-path='assets/images'
-            width='600'
-            height='400'
-            loading='lazy'
-            decoding='async'
-            alt='Pet Art With Heart desktop homepage presenting commissioned pet portraits and introductory content'
-          />
-          <figcaption class='case-caption'>Artwork-led desktop homepage</figcaption>
-        </figure>
-
-        <article class='case-study-block case-study-block--decisions'>
-          <h2>Key decisions</h2>
-          <ul>
-            <li>
-              I used semantic HTML and a clear heading structure so the content remains easy to
-              understand and navigate without depending on JavaScript. This also gives search
-              engines useful context about the artwork and commission service.
-            </li>
-            <li>
-              The custom responsive layout gives the portraits enough space while keeping the
-              supporting text readable. Typography, spacing, and image placement were adjusted
-              deliberately rather than fitted into a general-purpose template.
-            </li>
-            <li>
-              Responsive image files reduce unnecessary downloads on smaller screens. Lazy loading
-              and asynchronous decoding keep artwork further down the page from delaying the initial
-              view.
-            </li>
-            <li>
-              I kept decorative movement lightweight and CSS-based. It adds some warmth to the
-              brand, but the portraits remain the strongest visual element and the interface stays
-              usable when animation is unavailable.
-            </li>
-          </ul>
-        </article>
-
-        <figure class='case-study-item case-study-media--mobile'>
-          <img
-            class='thumb'
-            src='/portfolio/assets/images/site-petartmobile-600.webp'
-            data-src='site-petartmobile-600.webp'
-            data-path='assets/images'
-            width='600'
-            height='515'
-            loading='lazy'
-            decoding='async'
-            alt='Pet Art With Heart mobile homepage and navigation presenting pet portrait artwork'
-          />
-          <figcaption class='case-caption'>Mobile homepage and navigation</figcaption>
-        </figure>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/petart-new-gallery-desktop-600.webp" data-src="petart-new-gallery-desktop-600.webp" data-path="assets/images" width="600" height="432" loading="lazy" decoding="async" alt="Current desktop portrait gallery with species navigation and original oil paintings" />
+            <figcaption class="case-caption">Current portrait gallery and category navigation</figcaption>
+          </figure>
+        </div>
       </div>
     </div>
-
-    <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The finished site brings the artwork, brand, service information, and contact journey
-        together in one responsive experience. Because this is my own working business rather than a
-        fictional brief, every design decision has a practical consequence. Images need to show
-        enough detail to represent the paintings honestly, while the surrounding content has to
-        answer real questions and establish trust. The project has been a useful reminder that an
-        expressive website still needs restraint: the design should give the work a setting, not
-        compete with it.
-      </p>
+    <div class="row case-outcome">
+      <h2 class="case-section-heading">Running a live website</h2>
+      <p>This is the website I rely on for my portrait business. I can keep improving it as new questions come up in conversations with customers. I recently added enquiry tracking and tested that it records a submitted enquiry. I can now start following how people find the site and reach the contact form.</p>
     </div>
-
-    <div class='back-to-work-container'>
+    <div class="back-to-work-container">
       <a
-        href='/portfolio/#work'
-        class='label-link back-to-work-label'
+        href="/portfolio/#work"
+        class="label-link back-to-work-label"
         data-back
-        data-back-fallback='/portfolio/#work'
-        aria-label='Back to Work'
+        data-back-fallback="/portfolio/#work"
+        aria-label="Back to Work"
       >
-        <svg class='icon icon-18 arrow-icon' aria-hidden='true'>
-          <use href='#i-arrow-left' />
-        </svg>
-        <span class='label-text'>Back to Work</span>
+        <svg class="icon icon-18 arrow-icon" aria-hidden="true"><use
+            href="#i-arrow-left"
+          /></svg>
+        <span class="label-text">Back to Work</span>
       </a>
     </div>
   </div>
@@ -1072,15 +1550,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The portfolio now works as both a presentation of my projects and a front-end project in its
-        own right. Its visual character comes from my design background, while the code demonstrates
-        modular JavaScript, client-side routing, reusable data, responsive assets, theme logic, and
-        accessible motion. I keep refining it as the content grows. That process has made me more
-        selective with animation. An effect earns its place when it supports the atmosphere or helps
-        the interface feel responsive. If it distracts from the project itself, I simplify it.
-      </p>
+      <h2 class='case-section-heading'>An evolving project</h2>
+      <p>I use my portfolio to experiment with modular JavaScript, routing, themes and accessible animation. It also needs to be easy to maintain as I add projects. I have become more selective about motion: when an effect distracts from the work, I simplify it.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -1241,15 +1712,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        StudioBid brings public listings, authentication, bidding, credits, profiles, and auction
-        management into one responsive application. Building it in vanilla JavaScript forced me to
-        be deliberate about module boundaries and the flow of data between API requests and rendered
-        views. The project also exposed a basic truth about transactional interfaces: the user needs
-        to see the result of an action immediately. If a bid changes their credits but the page does
-        not show it clearly, the code may be correct while the experience still feels uncertain.
-      </p>
+      <h2 class='case-section-heading'>The finished application</h2>
+      <p>I built the auction flow with vanilla JavaScript, including bidding, credits and account management. Keeping the displayed balance up to date after a bid was especially important. A user should never have to guess whether an action succeeded.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -1408,15 +1872,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        Agility Bandits combines a responsive public blog with an authenticated content-management
-        flow. Building it strengthened my understanding of API requests, persistent authentication,
-        conditional interface states, form handling, and rendering content that cannot be predicted
-        in advance. It also brought my design and development experience together in a useful way.
-        The brand creates the personality, but the structure still has to work when an administrator
-        publishes a new post with completely different content.
-      </p>
+      <h2 class='case-section-heading'>The finished blog</h2>
+      <p>I built a public blog and an authenticated publishing area. The interesting part was making the interface work with content coming from the API, rather than with the images and titles I originally designed around. New posts still need to fit the layout without any manual changes.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -1567,18 +2024,8 @@
     </div>
 
     <div class='row'>
-      <h3>Reflection</h3>
-      <p>
-        Rainy Days strengthened my foundation in
-        <strong>semantic HTML, responsive CSS, vanilla JavaScript, and e-commerce UI structure</strong>.
-        The project helped me practice turning product and checkout content into a clear interface
-        with reusable layout patterns and consistent visual hierarchy.
-      </p>
-      <p>
-        It remains useful in my portfolio as an example of earlier front-end fundamentals: building
-        a complete shopping flow, keeping the structure accessible, and making the interface work
-        across different screen sizes.
-      </p>
+      <h3>What I learned</h3>
+      <p>Rainy Days was one of my earlier front-end projects. I built a shopping flow using HTML, CSS and JavaScript, and learned how reusable layouts help keep the product and checkout pages consistent across screen sizes.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -1737,18 +2184,8 @@
     </div>
 
     <div class='row'>
-      <h3>Reflection</h3>
-      <p>
-        Gemenskapet Science Museum strengthened my understanding of
-        <strong>semantic structure, responsive CSS, accessibility, and visual hierarchy</strong>.
-        Because the build used HTML and CSS only, every layout and interaction decision had to be
-        solved through strong structure, careful spacing, and clear styling.
-      </p>
-      <p>
-        The project also helped me balance a playful design direction with museum credibility. The
-        colorful palette, rounded shapes, and friendly layout support a younger audience while still
-        keeping the information easy to scan and understand.
-      </p>
+      <h3>What I learned</h3>
+      <p>I built the museum site using HTML and CSS only. That made me focus on the structure and spacing of each page. I wanted the website to feel inviting to children without making the practical visitor information difficult to find.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -1912,20 +2349,8 @@
     </div>
 
     <div class='row'>
-      <h3>Reflection</h3>
-      <p>
-        Social Sparks strengthened my real world front-end skills around
-        <strong>API-driven UI</strong>
-        and
-        <strong>authentication flows</strong>. This project was primarily code focused (no dedicated
-        UI design phase), so my main goal was to build a clean, predictable experience through solid
-        structure, form validation/feedback, and consistent state handling.
-      </p>
-      <p>
-        The biggest win was creating a reusable request layer and learning how to keep the UI stable
-        even when the data varies. It’s also a project I can iterate on visually later without
-        sacrificing clean architecture and readable code.
-      </p>
+      <h3>What I learned</h3>
+      <p>This project was primarily about code rather than a dedicated UI design phase. I worked on authentication, forms and reusable API requests, including feedback when something goes wrong. I can refine the visual design later without having to rewrite the request logic.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -1941,7 +2366,8 @@
       </a>
     </div>
   </div>
-</section> <section
+</section>
+      <section
   id='case-lumastays-design'
   class='fullscreen-section case-study-section'
   data-title='Case Study: Luma Stays — Web &amp; Interaction Design | Katja Turnsek'
@@ -2131,15 +2557,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The final design connects discovery, venue comparison, booking, profiles, and listing
-        management without treating them as isolated features. The completed application received a
-        <strong>Grade A</strong>. The most valuable part of the project was designing one system for
-        users with different permissions and goals. It pushed me to think beyond individual screens
-        and consider what information should persist, what should change with the user’s role, and
-        when an action needs to become visible.
-      </p>
+      <h2 class='case-section-heading'>The finished design</h2>
+      <p>The completed application received a <strong>Grade A</strong>. Designing the customer and venue-manager journeys was the most interesting part for me. I had to think about how the same pages change depending on who is signed in, and which actions should be visible to each person.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -2156,203 +2575,98 @@
     </div>
   </div>
 </section> <section
-  id='case-petart-design'
-  class='fullscreen-section case-study-section'
-  data-title='Case Study: Pet Art With Heart — Web &amp; Interaction Design | Katja Turnsek'
-  data-description='UX/UI case study for a real-world pet portrait business, focused on artwork hierarchy, trust, commission pathways, and responsive gallery design.'
-  data-case='petart'
-  aria-labelledby='case-petart-design-title'
+  id="case-petart-design"
+  class="fullscreen-section case-study-section"
+  data-title="Case Study: Pet Art with Heart — UI &amp; Interaction Design | Katja Turnsek"
+  data-description="A refined, artwork-led commercial experience that helps customers understand and commission a personal painting."
+  data-case="petart-design"
+  aria-labelledby="case-petart-design-title"
 >
-  <div class='rows'>
-    <div class='row'>
-      <div class='case-study-header'>
-        <p class='case-eyebrow'>Web &amp; Interaction Design</p>
-        <h1 id='case-petart-design-title'>Pet Art With Heart</h1>
-        <p class='case-subtitle'>
-          An artwork-led experience that introduces a personal commission service with warmth,
-          clarity, and trust.
-        </p>
-
-        <dl class='case-summary' aria-label='Project summary'>
-          <div>
-            <dt>Role</dt>
-            <dd>Brand, UX/UI, content, and art direction</dd>
-          </div>
-          <div>
-            <dt>Scope</dt>
-            <dd>Independent real-world business site</dd>
-          </div>
-          <div>
-            <dt>Status</dt>
-            <dd>Ongoing</dd>
-          </div>
-          <div>
-            <dt>Tools</dt>
-            <dd>Figma, wireframing, responsive UI, visual identity</dd>
-          </div>
-          <div>
-            <dt>Outcome</dt>
-            <dd>Live commission portfolio</dd>
-          </div>
+  <div class="rows">
+    <div class="row">
+      <div class="case-study-header">
+        <p class="case-eyebrow">UI &amp; Interaction Design</p>
+        <h1 id="case-petart-design-title">Pet Art with Heart</h1>
+        <p class="case-subtitle">A refined, artwork-led commercial experience
+          that helps customers understand and commission a personal painting.</p>
+        <dl class="case-summary" aria-label="Project summary">
+          <div><dt>Role</dt><dd>Brand, UX/UI &amp; art direction</dd></div>
+          <div><dt>Scope</dt><dd>Independent commercial website</dd></div>
+          <div><dt>Status</dt><dd>Live, ongoing</dd></div>
+          <div><dt>Tools</dt><dd>Responsive design, information architecture</dd></div>
+          <div><dt>Outcome</dt><dd>Service discovery &amp; enquiry</dd></div>
         </dl>
-
-        <div class='tech-demo-wrapper case-demo-wrapper'>
-          <div class='demo-links' data-auto='demo' data-case='petart-design'></div>
-        </div>
-
+        <div class="tech-demo-wrapper case-demo-wrapper"><div
+            class="demo-links"
+            data-auto="demo"
+            data-case="petart-design"
+          ></div></div>
         <nav
-          class='project-switcher'
-          aria-label='Pet Art With Heart sections'
-          data-auto='switcher'
-          data-case='petart'
+          class="project-switcher"
+          aria-label="Pet Art with Heart sections"
+          data-auto="switcher"
+          data-case="petart-design"
         ></nav>
       </div>
     </div>
-
-    <div class='row'>
-      <h2 class='case-section-heading'>The brief</h2>
-      <p>
-        Pet Art With Heart needed to work as both an artist portfolio and the first step in a
-        commission relationship. The design had to let the portraits create an emotional first
-        impression while helping visitors understand the service, feel confident in the artist, and
-        know how to make contact.
-      </p>
+    <div class="row">
+      <h2 class="case-section-heading">The brief</h2>
+      <p>The website presents hand-painted pet portraits while making a highly
+        personal purchase easier to understand. It balances premium art
+        presentation with information customers need before making a decision.</p>
     </div>
-
-    <div class='row'>
-      <div class='case-study-grid'>
-        <article class='case-study-block case-study-block--challenge'>
-          <h2>Challenge</h2>
-          <p>
-            The artwork needed visual space, but a gallery alone would not answer the practical and
-            emotional questions behind a custom portrait. The experience had to balance storytelling
-            with information and guide visitors toward a commission without feeling sales-heavy.
-          </p>
-          <ul>
-            <li>Keep the portraits as the strongest visual element</li>
-            <li>
-              Build trust through personal context, process information, and clear next steps
-            </li>
-            <li>
-              Create a distinctive identity that does not compete with different artwork styles
-            </li>
+    <div class="row">
+      <div class="case-study-series">
+        <div class="case-study-pair">
+          <article class="case-study-block">
+            <h2>Challenge</h2>
+            <p>The challenge is to build trust and guide a visitor from an
+            emotional connection with the artwork to a confident enquiry. A
+            gallery alone cannot explain sizes, composition, pricing, process or
+            how to provide useful reference photographs.</p>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/petart-new-wireframes-600.webp" data-src="petart-new-wireframes-600.webp" data-path="assets/images" width="600" height="512" loading="lazy" decoding="async" alt="Current Figma designs for the homepage, gallery, prices and mobile navigation" />
+            <figcaption class="case-caption">Figma designs for the current website</figcaption>
+          </figure>
+        </div>
+        <div class="case-study-pair case-study-pair--reverse">
+          <article class="case-study-block">
+            <h2>Key decisions</h2>
+            <ul>
+            <li>Designed the visual hierarchy around the portraits, restrained
+              typography and a warm, recognisable brand palette.</li>
+            <li>Grouped galleries, detailed commission information and practical
+              guides around common customer needs.</li>
+            <li>Placed clear, understated calls to action near natural decision
+              points and connected the journey to Portrait Atelier.</li>
+            <li>Preserved readable layouts and intuitive navigation across
+              screen sizes and languages.</li>
           </ul>
-        </article>
-
-        <figure class='case-study-item case-study-media--explore'>
-          <img
-            class='thumb'
-            src='/portfolio/assets/images/design-petartmoodboard-600.webp'
-            data-src='design-petartmoodboard-600.webp'
-            data-path='assets/images'
-            width='600'
-            height='517'
-            loading='lazy'
-            decoding='async'
-            alt='Pet Art With Heart mood board showing colours, typography, and visual inspiration'
-          />
-          <figcaption class='case-caption'>
-            Mood board balancing warmth, craft, and a restrained gallery setting
-          </figcaption>
-        </figure>
-
-        <article class='case-study-block case-study-block--decisions'>
-          <h2>Key decisions</h2>
-          <ul>
-            <li>
-              Used generous whitespace and quiet typography so detailed portraits remain the main
-              focus across the site
-            </li>
-            <li>
-              Structured the content around artwork, artist story, commission context, and contact
-              rather than presenting disconnected gallery pages
-            </li>
-            <li>
-              Repeated clear but understated calls to action at natural decision points instead of
-              relying on a single contact link
-            </li>
-            <li>
-              Kept interaction subtle so hover and motion cues support navigation without competing
-              with the emotional character of the work
-            </li>
-          </ul>
-        </article>
-
-        <figure class='case-study-item case-study-media--booking'>
-          <img
-            class='thumb'
-            src='/portfolio/assets/images/design-petartprototype-600.webp'
-            data-src='design-petartprototype-600.webp'
-            data-path='assets/images'
-            width='600'
-            height='439'
-            loading='lazy'
-            decoding='async'
-            alt='Pet Art With Heart desktop prototype showing an artwork-led page layout'
-          />
-          <figcaption class='case-caption'>
-            High-fidelity prototype with artwork-led hierarchy and clear content sections
-          </figcaption>
-        </figure>
-
-        <article class='case-study-block'>
-          <h2>From structure to presentation</h2>
-          <p>
-            Wireframes were used to establish reading order and content rhythm before the artwork
-            and visual identity were applied. This made it easier to test whether the site still
-            made sense without relying on decorative styling.
-          </p>
-          <ul>
-            <li>
-              Planned a simple route from first impression to service understanding and contact
-            </li>
-            <li>Alternated gallery moments with concise explanatory content</li>
-            <li>Adjusted image scale and content stacking for narrower screens</li>
-          </ul>
-        </article>
-
-        <figure class='case-study-item'>
-          <img
-            class='thumb'
-            src='/portfolio/assets/images/design-petartwireframes-900.webp'
-            data-src='design-petartwireframes-900.webp'
-            data-path='assets/images'
-            width='900'
-            height='574'
-            loading='lazy'
-            decoding='async'
-            alt='Pet Art With Heart desktop wireframes showing the planned content hierarchy'
-          />
-          <figcaption class='case-caption'>
-            Wireframes establishing content order before visual styling
-          </figcaption>
-        </figure>
+          </article>
+          <figure class="case-study-item">
+            <img class="thumb" src="/portfolio/assets/images/petart-new-style-guide-600.webp" data-src="petart-new-style-guide-600.webp" data-path="assets/images" width="600" height="685" loading="lazy" decoding="async" alt="Pet Art with Heart style guide showing the palette, typography, artwork and UI components" />
+            <figcaption class="case-caption">Visual style guide: colours, typography and UI components</figcaption>
+          </figure>
+        </div>
       </div>
     </div>
-
-    <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The final experience gives the artwork room to create an emotional connection while the
-        supporting content explains the real commission service clearly. Because this is my own
-        ongoing art business, the design also has to remain practical to update as new portraits and
-        information are added. It strengthened how I connect brand expression with a focused,
-        trustworthy user journey.
-      </p>
+    <div class="row case-outcome">
+      <h2 class="case-section-heading">Designing for my own customers</h2>
+      <p>I know from painting commissions that customers often need time to decide on a portrait. I want the website to show the quality of my work first, then make it easy to find prices, examples and practical advice. I keep refining the design as I learn more about what people need before they get in touch.</p>
     </div>
-
-    <div class='back-to-work-container'>
+    <div class="back-to-work-container">
       <a
-        href='/portfolio/#work'
-        class='label-link back-to-work-label'
+        href="/portfolio/#work"
+        class="label-link back-to-work-label"
         data-back
-        data-back-fallback='/portfolio/#work'
-        aria-label='Back to Work'
+        data-back-fallback="/portfolio/#work"
+        aria-label="Back to Work"
       >
-        <svg class='icon icon-18 arrow-icon' aria-hidden='true'>
-          <use href='#i-arrow-left' />
-        </svg>
-        <span class='label-text'>Back to Work</span>
+        <svg class="icon icon-18 arrow-icon" aria-hidden="true"><use
+            href="#i-arrow-left"
+          /></svg>
+        <span class="label-text">Back to Work</span>
       </a>
     </div>
   </div>
@@ -2508,14 +2822,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The portfolio now presents my design and development work as connected skills while still
-        giving each area its own space. The structure can also grow as I add stronger projects and
-        remove older work. Designing it taught me to be more selective with animation. A few
-        well-placed interactions make more of an impression than adding movement to every section,
-        especially on pages where the projects should receive most of the attention.
-      </p>
+      <h2 class='case-section-heading'>An evolving design</h2>
+      <p>I want my portfolio to show both design and development, without making the visitor search for the work that interests them. As I add projects, I keep the layout and animation simple enough that the projects remain the focus.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -2680,15 +2988,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The final design combines a playful identity with a practical blog structure that can adapt
-        to real API content. Working on both the public pages and the admin flow helped me think
-        about the website from two different perspectives. Readers need a simple way to find and
-        enjoy the content, while the administrator needs clear controls for keeping that content up
-        to date. It also taught me to test layouts with less predictable content instead of
-        designing every card around an ideal title or image.
-      </p>
+      <h2 class='case-section-heading'>The finished design</h2>
+      <p>I enjoyed creating the personality of the blog around Roi, but I also needed layouts that work with real posts. Designing the admin pages alongside the public blog made me consider the needs of the reader and the person publishing content.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -2868,17 +3169,8 @@
       </div>
 
       <div class='row'>
-        <h3>Reflection</h3>
-        <p>
-          Using three colors instead of the usual one-two created
-          <strong>energy and variety</strong>
-          without sacrificing harmony-feedback that was
-          <strong>positively noted by my teacher</strong>. Centering the system on Avenir and
-          rounded components kept the experience
-          <strong>youthful, accessible, and trustworthy</strong>.
-        </p><p>From research and user flows to prototypes, the design invites curiosity while
-          staying practical and easy to use.
-        </p>
+        <h3>The finished design</h3>
+      <p>I used three colours, Avenir typography and rounded shapes to give the museum a playful character. My teacher noted that the three colours worked well together. I wanted children to feel curious about the museum while keeping the information easy for their parents to find.</p>
       </div>
     </div>
 
@@ -3080,15 +3372,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The final design covers the complete shopping journey on desktop and mobile. This was one of
-        my earlier course projects, and it helped me understand how much consistency matters in an
-        online shop. Reusing the same card, button, and form patterns made the different pages feel
-        connected and made the purchase process easier to follow. In later projects, I have
-        developed this further by paying more attention to accessibility, feedback states, and
-        content that can change after the design is finished.
-      </p>
+      <h2 class='case-section-heading'>What I learned</h2>
+      <p>This was one of my earlier course projects. Reusing the same buttons, cards and form patterns across the shop made the pages easier to design and more consistent. In later projects I have paid more attention to accessibility and the less predictable states of an interface.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -3296,15 +3581,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The final design supports browsing, bidding, selling, and account management through one
-        consistent interface. Working through the auction states before development helped expose
-        conditions that a static happy-path design would miss: expired listings, insufficient
-        credits, ownership, authentication, and bids that are no longer high enough. The project
-        taught me to consider the whole interaction: what users see before they do something, what
-        happens while it is being processed, and whether the result is clear afterwards.
-      </p>
+      <h2 class='case-section-heading'>Designing beyond the ideal case</h2>
+      <p>Mapping the auction states before development helped me catch details I might otherwise have missed: expired listings, insufficient credits, and bids that are no longer high enough. I could design the feedback for those situations before writing the code.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -3320,8 +3598,7 @@
       </a>
     </div>
   </div>
-</section>
-      <section
+</section> <section
   id='case-heartasylum-logotype'
   class='fullscreen-section case-study-section'
   data-title='Case Study: Heart Asylum — Logo Suite &amp; Cover Art | Katja Turnsek'
@@ -3459,14 +3736,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The result is a connected set of assets rather than only one logo. The different logo
-        versions provide practical options for small digital placements and larger graphics, while
-        the cover carries the same dark character in a more atmospheric way. This project helped me
-        develop a visual system that communicates the feeling of the music while still working
-        across very different sizes and formats.
-      </p>
+      <h2 class='case-section-heading'>The finished identity</h2>
+      <p>I created several logo versions and a cover that share the same dark atmosphere. The simpler versions work at small sizes, while the cover gives the imagery more room.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -3836,7 +4107,7 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
+      <h2 class='case-section-heading'>The published book</h2>
 
       <p>
         I completed the full illustration set and carried the visual work through revisions and
@@ -3847,11 +4118,7 @@
       </p>
 
       <p>
-        The project demonstrates my ability to manage a detailed, long-form illustration commission
-        from early sketches and character development through digital production and final
-        publication. It also strengthened my experience in visual storytelling, character
-        consistency, print preparation, and responding carefully to detailed client and publisher
-        feedback.
+        Keeping the characters consistent from one illustration to the next was a big part of the work. I worked through revisions with the client and publisher, then prepared the illustrations for the printed book.
       </p>
 
       <p class='case-caption'>
@@ -4022,14 +4289,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The finished identity connects my fine-art work with a practical brand system. The icon is
-        detailed enough to feel personal but simple enough to remain recognisable as a small profile
-        image. The different lockups also give me flexibility when adding the logo to new formats.
-        This project showed me how an expressive pencil sketch can keep its original personality
-        after being simplified and prepared for real-world use.
-      </p>
+      <h2 class='case-section-heading'>From sketch to identity</h2>
+      <p>I wanted the logo to retain the character of my original pencil sketch, even when it appears as a small profile image. Different versions make it possible to use the same identity on my website, social profiles and other materials.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -4047,8 +4308,7 @@
       </a>
     </div>
   </div>
-</section>
-      <section
+</section> <section
   id='case-logina'
   class='fullscreen-section case-study-section'
   data-title='Case Study: Logina — Selected Professional Work | Katja Turnsek'
@@ -4530,7 +4790,7 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
+      <h2 class='case-section-heading'>My work at Logina</h2>
 
       <p>
         This selection represents only part of the work I produced at Logina, but it shows the
@@ -4539,10 +4799,7 @@
       </p>
 
       <p>
-        Although the visual style belongs to an earlier period of digital design, the underlying
-        work remains relevant. Each project required me to understand an unfamiliar technical
-        product, work with technical colleagues, organise complex information, and translate it into
-        communication suited to its audience and format.
+        The work often involved learning about a technical product from colleagues before I could illustrate it or explain how to use it. It gave me a lot of practice turning unfamiliar information into something people could understand.
       </p>
 
       <p class='case-caption'>
@@ -4748,14 +5005,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The finished system gives Agility Bandits a recognisable personality that works from a small
-        social icon to a complete website layout. Roi makes the brand personal, while the supporting
-        graphics provide enough variation to use the identity without placing the full logo
-        everywhere. This project helped me understand how one central character can become the
-        starting point for a wider and more flexible visual system.
-      </p>
+      <h2 class='case-section-heading'>Building the identity around Roi</h2>
+      <p>Roi gives Agility Bandits its personality. I developed supporting graphics so that the identity is recognisable even when the complete logo is not present.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -4918,14 +5169,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The finished identity is intentionally direct. The gavel communicates the auction concept
-        quickly, while the pink accent and compact logo variations give StudioBid a consistent
-        presence across the product. Designing the identity alongside the interface helped me treat
-        the logo as a working part of the user experience rather than only as a graphic for
-        presentation.
-      </p>
+      <h2 class='case-section-heading'>The finished identity</h2>
+      <p>The gavel and pink accent give StudioBid a recognisable look. I designed the logo alongside the auction interface, so I could see how it worked in the actual navigation and at smaller sizes.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -5087,14 +5332,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The finished mark gives the portfolio a personal signature without using a typical design or
-        coding symbol. It keeps the movement and irregular character of the original sketches while
-        the different variations make it practical across the website and other formats. Designing
-        it for my own portfolio also reminded me that an expressive logo still needs to be tested in
-        the small, everyday places where people will see it most often.
-      </p>
+      <h2 class='case-section-heading'>My personal mark</h2>
+      <p>I wanted my own logo to feel like a signature, rather than a symbol for coding or design. I kept the movement from my original sketches and prepared variations for the different places where the mark appears.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -5254,15 +5493,8 @@
     </div>
 
     <div class='row case-outcome'>
-      <h2 class='case-section-heading'>Outcome and reflection</h2>
-      <p>
-        The completed identity feels youthful and inviting without losing its educational character.
-        The full logo introduces the museum clearly, while the magnifying-glass symbol can represent
-        it in smaller spaces. Creating horizontal, vertical, monochrome, and reversed versions from
-        the beginning also made the identity practical for both digital and printed applications.
-        This project helped me understand how several visual ideas can be combined into one flexible
-        symbol without making it unnecessarily complicated.
-      </p>
+      <h2 class='case-section-heading'>The finished identity</h2>
+      <p>The magnifying glass gave me a way to suggest curiosity and discovery without making the logo too complicated. I created different versions from the beginning so it would work in small digital spaces as well as print.</p>
     </div>
 
     <div class='back-to-work-container'>
@@ -5441,39 +5673,42 @@
     </div>
   </div>
 </section> <section
-  class='fullscreen-section'
-  id='about'
-  data-title='About — Katja Turnsek | UX/UI Designer & Front-End Developer'
-  data-description='UX/UI designer and front-end developer with a long professional background in art, visual communication, branding, and web design.'
+  class="fullscreen-section"
+  id="about"
+  data-title="About — Katja Turnsek | UX/UI Designer & Front-End Developer"
+  data-description="UX/UI designer and front-end developer with a long professional background in art, visual communication, branding, and web design."
 >
-  <div class='rows'>
-    <div class='row'>
+  <div class="rows">
+    <div class="row">
       <h1>About</h1>
       <h2>Design, UX, and the Code Behind It</h2>
 
-      <p class='align-right-60'>
+      <p class="align-right-60">
         I’m a
-        <strong>UX/UI designer and front-end developer</strong>, but my working life began in
-        <strong>visual design and art</strong>. That background still shapes how I approach digital
-        work: I care about clear structure, thoughtful details, and giving each project its own
-        visual character.
+        <strong>UX/UI designer and front-end developer</strong>, but my working
+        life began in
+        <strong>visual design and art</strong>. That background still shapes how
+        I approach digital work: I care about clear structure, thoughtful
+        details, and giving each project its own visual character.
       </p>
     </div>
 
-    <div class='row'>
+    <div class="row">
       <h3>My Story</h3>
 
       <p>
-        I spent many years working as a professional artist and running my own creative business.
-        Alongside that, I worked with branding, illustration, web design, touchscreen interfaces,
-        and other forms of visual communication. Working directly with clients taught me how to
-        listen, find the right direction, and turn an initial idea into something finished and
-        useful.
+        I spent many years working as a professional artist and running my own
+        creative business. Alongside that, I worked with branding, illustration,
+        web design, touchscreen interfaces, and other forms of visual
+        communication. Working directly with clients taught me how to listen,
+        find the right direction, and turn an initial idea into something
+        finished and useful.
       </p>
 
       <p>
-        I later studied front-end development at Noroff because I wanted to do more than design how
-        something should look, I wanted to build it too. Today, I work with
+        I later studied front-end development at Noroff because I wanted to do
+        more than design how something should look, I wanted to build it too.
+        Today, I work with
         <strong>HTML</strong>,
         <strong>CSS</strong>,
         <strong>JavaScript</strong>,
@@ -5484,137 +5719,148 @@
       </p>
 
       <p>
-        The part I enjoy most is where design and development meet. I can think through the
-        structure and visual direction, work out how the experience should behave, and then turn it
-        into a working interface. Understanding both sides also helps me make design decisions that
-        work in practice, not only on a screen in Figma.
+        I completed front-end development and am currently expanding my
+        expertise through UX Design studies at Noroff, including user research,
+        ideation, interaction design and usability testing. My work combines
+        independent commercial product development with evidence-led design
+        practice.
+      </p>
+
+      <p>
+        The part I enjoy most is where design and development meet. I can think
+        through the structure and visual direction, work out how the experience
+        should behave, and then turn it into a working interface. Understanding
+        both sides also helps me make design decisions that work in practice,
+        not only on a screen in Figma.
       </p>
 
       <p>
         When I’m not designing or coding, I paint
         <strong>fine-art pet portraits</strong>
-        in oils. It may seem like very different work, but it requires much of the same patience,
-        attention to detail, and care for the person on the other side.
+        in oils. It may seem like very different work, but it requires much of
+        the same patience, attention to detail, and care for the person on the
+        other side.
       </p>
     </div>
 
-    <div class='row'>
+    <div class="row">
       <h3>Skills at a Glance</h3>
     </div>
 
-    <div class='animated-bars'>
-      <div class='bar-stack'>
-        <div class='bar bar-bg'></div>
-        <div class='bar bar-1'>
-          <span class='bar-label'>UX/UI DESIGN &amp; PROTOTYPING</span>
+    <div class="animated-bars">
+      <div class="bar-stack">
+        <div class="bar bar-bg"></div>
+        <div class="bar bar-1">
+          <span class="bar-label">UX/UI DESIGN &amp; PROTOTYPING</span>
         </div>
       </div>
 
-      <div class='bar-stack'>
-        <div class='bar bar-bg'></div>
-        <div class='bar bar-2'>
-          <span class='bar-label'>FRONT-END DEVELOPMENT</span>
+      <div class="bar-stack">
+        <div class="bar bar-bg"></div>
+        <div class="bar bar-2">
+          <span class="bar-label">FRONT-END DEVELOPMENT</span>
         </div>
       </div>
 
-      <div class='bar-stack'>
-        <div class='bar bar-bg'></div>
-        <div class='bar bar-3'>
-          <span class='bar-label'>VISUAL DESIGN &amp; BRANDING</span>
+      <div class="bar-stack">
+        <div class="bar bar-bg"></div>
+        <div class="bar bar-3">
+          <span class="bar-label">VISUAL DESIGN &amp; BRANDING</span>
         </div>
       </div>
     </div>
 
-    <div class='row'>
-      <div class='demo-links'>
+    <div class="row">
+      <div class="demo-links">
         <a
-          href='https://github.com/KatjaTurnsek'
-          target='_blank'
-          class='label-link online-demo-label'
-          rel='noopener'
+          href="https://github.com/KatjaTurnsek"
+          target="_blank"
+          class="label-link online-demo-label"
+          rel="noopener"
         >
-          <span class='label-text'>View GitHub</span>
-          <svg class='icon icon-18 arrow-icon' aria-hidden='true'>
-            <use href='#i-arrow-right' />
+          <span class="label-text">View GitHub</span>
+          <svg class="icon icon-18 arrow-icon" aria-hidden="true">
+            <use href="#i-arrow-right" />
           </svg>
         </a>
 
         <a
-          href='/portfolio/#contact'
-          class='label-link online-demo-label'
-          aria-label='Go to contact section'
+          href="/portfolio/#contact"
+          class="label-link online-demo-label"
+          aria-label="Go to contact section"
         >
-          <span class='label-text'>Contact Me</span>
-          <svg class='icon icon-18 arrow-icon' aria-hidden='true'>
-            <use href='#i-arrow-right' />
+          <span class="label-text">Contact Me</span>
+          <svg class="icon icon-18 arrow-icon" aria-hidden="true">
+            <use href="#i-arrow-right" />
           </svg>
         </a>
       </div>
     </div>
   </div>
 
-  <div class='testimonial-section'>
-    <div class='testimonial'>
-      <div class='testimonial-label'>
-        <svg class='icon icon-14 arrow-icon' aria-hidden='true'>
-          <use href='#i-arrow-down' />
+  <div class="testimonial-section">
+    <div class="testimonial">
+      <div class="testimonial-label">
+        <svg class="icon icon-14 arrow-icon" aria-hidden="true">
+          <use href="#i-arrow-down" />
         </svg>
-        <h3 class='label-text'>Testimonials</h3>
+        <h3 class="label-text">Testimonials</h3>
       </div>
 
-      <div class='circle-button'>
-        <svg class='icon' aria-hidden='true'>
-          <use href='#i-comment' />
+      <div class="circle-button">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-comment" />
         </svg>
       </div>
     </div>
   </div>
 
-  <div class='rows'>
-    <div class='row'>
-      <figure class='testimonial-card'>
+  <div class="rows">
+    <div class="row">
+      <figure class="testimonial-card">
         <blockquote>
-          “Katja is creative by nature and approaches every assignment with great dedication. Her
-          work combines strong visual sense with clear structure, and she takes pride in delivering
-          well-crafted, functional designs. Always positive, outgoing, and easy to collaborate with,
-          a true professional and a pleasure to have on the team.”
+          “Katja is creative by nature and approaches every assignment with
+          great dedication. Her work combines strong visual sense with clear
+          structure, and she takes pride in delivering well-crafted, functional
+          designs. Always positive, outgoing, and easy to collaborate with, a
+          true professional and a pleasure to have on the team.”
         </blockquote>
 
         <figcaption>
-          <span class='author'>Damjan Strucl</span>
-          <span class='role'>CEO, Logina d.o.o</span>
+          <span class="author">Damjan Strucl</span>
+          <span class="role">CEO, Logina d.o.o</span>
         </figcaption>
       </figure>
     </div>
 
-    <div class='row'>
-      <figure class='testimonial-card'>
+    <div class="row">
+      <figure class="testimonial-card">
         <blockquote>
-          “We are extremely happy with the logo and CD cover design created by Katja Turnsek. Her
-          work perfectly captured the spirit and identity of Heart Asylum, combining creativity and
-          professionalism throughout the process. We highly recommend her for any visual design
-          projects.”
+          “We are extremely happy with the logo and CD cover design created by
+          Katja Turnsek. Her work perfectly captured the spirit and identity of
+          Heart Asylum, combining creativity and professionalism throughout the
+          process. We highly recommend her for any visual design projects.”
         </blockquote>
 
         <figcaption>
-          <span class='author'>Heart Asylum</span>
-          <span class='role'>Alternative Rock Duo</span>
+          <span class="author">Heart Asylum</span>
+          <span class="role">Alternative Rock Duo</span>
         </figcaption>
       </figure>
     </div>
 
-    <div class='back-to-work-container'>
+    <div class="back-to-work-container">
       <a
-        href='/portfolio/'
-        class='label-link back-to-work-label'
+        href="/portfolio/"
+        class="label-link back-to-work-label"
         data-back
-        data-back-fallback='/portfolio/'
-        aria-label='Go back'
+        data-back-fallback="/portfolio/"
+        aria-label="Go back"
       >
-        <svg class='icon icon-18 arrow-icon' aria-hidden='true'>
-          <use href='#i-arrow-left' />
+        <svg class="icon icon-18 arrow-icon" aria-hidden="true">
+          <use href="#i-arrow-left" />
         </svg>
-        <span class='label-text'>Back to Home</span>
+        <span class="label-text">Back to Home</span>
       </a>
     </div>
   </div>
