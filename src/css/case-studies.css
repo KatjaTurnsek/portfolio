@@ -402,3 +402,82 @@
     text-align: center;
   }
 }
+
+
+/* Alternating evidence rows, using the same two-column rhythm as Luma Stays. */
+.case-study-series {
+  display: grid;
+  gap: clamp(42px, 7vw, 84px);
+  width: 100%;
+}
+.case-study-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: calc(var(--cs-gutter) * 2);
+}
+.case-study-pair > * {
+  min-width: 0;
+}
+.case-study-pair--reverse > .case-study-block {
+  grid-column: 2;
+  grid-row: 1;
+}
+.case-study-pair--reverse > figure {
+  grid-column: 1;
+  grid-row: 1;
+}
+.case-study-pair--section {
+  border-top: 1px solid var(--pill-border);
+  padding-top: clamp(36px, 6vw, 70px);
+}
+.case-study-pair--section > .case-study-block {
+  border-top: 0;
+  padding-top: 0;
+}
+.case-screen-group {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(8px, 1vw, 14px);
+  align-items: start;
+  width: 100%;
+}
+.case-screen-group--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.case-screen-group--mixed {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: center;
+}
+.case-screen-group img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: top;
+}
+@media (max-width: 850px) {
+  .case-study-pair {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .case-study-pair--reverse > .case-study-block,
+  .case-study-pair--reverse > figure {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .case-study-pair > .case-study-block {
+    margin-top: 0;
+  }
+}
+
+/* Original portfolio development case uses these two named grid positions. */
+@media (min-width: 851px) {
+  .case-study-grid > .case-study-media--desktop {
+    grid-row: 1;
+    grid-column: 2;
+  }
+  .case-study-grid > .case-study-media--mobile {
+    grid-row: 2;
+    grid-column: 1;
+  }
+}

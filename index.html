@@ -17,14 +17,23 @@
       >
         <defs>
           <filter id="goo">
-            <feGaussianBlur in="SourceGraphic" stdDeviation="30" result="blur" />
+            <feGaussianBlur
+              in="SourceGraphic"
+              stdDeviation="30"
+              result="blur"
+            />
             <feColorMatrix
               in="blur"
               type="matrix"
               values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 40 -20"
               result="goo"
             />
-            <feComposite in="SourceGraphic" in2="goo" operator="atop" result="finalGoo" />
+            <feComposite
+              in="SourceGraphic"
+              in2="goo"
+              operator="atop"
+              result="finalGoo"
+            />
           </filter>
         </defs>
         <g class="blobs" id="blobs-g" filter="url(#goo)"></g>
@@ -34,15 +43,19 @@
     {{> header }} {{> menu }}
 
     <main>
-      {{> home }} {{> work }} {{> case-lumastays }} {{> case-littlejoyshop }} {{> case-petart }} {{>
-      case-portfolio }} {{> case-studiobid }} {{> case-agilitybandits }} {{> case-rainydays }} {{>
-      case-semester-project-1 }} {{> case-social-sparks }} {{> case-lumastays-design }} {{>
-      case-petart-design }} {{> case-portfolio-design }} {{> case-agilitybandits-design }} {{>
-      case-semester-project-1-design }} {{> case-rainydays-design }} {{> case-studiobid-design }}
-      {{> case-heartasylum-logotype }} {{> case-merlins-big-surprise }} {{> case-petart-logotype }}
-      {{> case-logina }} {{> case-agilitybandits-logotype }} {{> case-studiobid-logotype }} {{>
-      case-portfolio-logotype }} {{> case-semester-project-1-logotype }} {{> services }} {{> about
-      }} {{> contact }} {{> thank-you }}
+      {{> home }} {{> work }} {{> case-atelier-ux }} {{> case-atelier }} {{>
+      case-atelier-design }} {{> case-ykb }} {{> case-securestep }} {{>
+      case-lumastays }} {{> case-littlejoyshop }} {{> case-petart }} {{>
+      case-portfolio }} {{> case-studiobid }} {{> case-agilitybandits }} {{>
+      case-rainydays }} {{> case-semester-project-1 }} {{> case-social-sparks }}
+      {{> case-lumastays-design }} {{> case-petart-design }} {{>
+      case-portfolio-design }} {{> case-agilitybandits-design }} {{>
+      case-semester-project-1-design }} {{> case-rainydays-design }} {{>
+      case-studiobid-design }} {{> case-heartasylum-logotype }} {{>
+      case-merlins-big-surprise }} {{> case-petart-logotype }} {{> case-logina
+      }} {{> case-agilitybandits-logotype }} {{> case-studiobid-logotype }} {{>
+      case-portfolio-logotype }} {{> case-semester-project-1-logotype }} {{>
+      services }} {{> about }} {{> contact }} {{> thank-you }}
     </main>
 
     {{> footer }}

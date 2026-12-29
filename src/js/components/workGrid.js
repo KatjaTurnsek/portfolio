@@ -84,12 +84,26 @@ function formatStack(stack = 'HTML | CSS') {
  * @returns {string} HTML
  */
 function WorkTile(p = {}) {
-  const { href, imgSrc, imgAlt = '', title = '', stack = 'HTML | CSS', description = '', aria } = p;
+  const {
+    href,
+    imgSrc,
+    imgAlt = '',
+    title = '',
+    stack = 'HTML | CSS',
+    description = '',
+    aria,
+    mockupScreens,
+    mockupTheme,
+  } = p;
 
   const label = aria || (title ? `View ${title} case study` : 'Open project');
   const descriptionMarkup = description
     ? `<p class="work-description">${escapeHtml(description)}</p>`
     : '';
+
+  const artwork = mockupScreens?.length
+    ? `<div class="project-mockup project-mockup--${escapeHtml(mockupTheme)}" aria-hidden="true">${mockupScreens.map((src) => `<span class="project-mockup-phone"><img src="${escapeHtml(src)}" alt="" loading="lazy" decoding="async" /></span>`).join('')}</div>`
+    : `<img class="thumb" data-src="${escapeHtml(imgSrc)}" alt="${escapeHtml(imgAlt)}" loading="lazy" decoding="async" />`;
 
   return `
     <div class="work-item-wrapper">
@@ -99,14 +113,7 @@ function WorkTile(p = {}) {
           class="work-link"
           aria-label="${escapeHtml(label)}"
         >
-          <!-- data-src is replaced by responsiveImages.js -->
-          <img
-            class="thumb"
-            data-src="${escapeHtml(imgSrc)}"
-            alt="${escapeHtml(imgAlt)}"
-            loading="lazy"
-            decoding="async"
-          />
+          ${artwork}
           <div class="work-overlay">
             <h4>${escapeHtml(title)}</h4>
           </div>
@@ -132,7 +139,7 @@ function WorkTile(p = {}) {
  * Safe to call multiple times; it overwrites the mount.
  *
  * @param {string} mountSelector
- * @param {'website'|'design'|'logotype'} category
+ * @param {'ux'|'website'|'design'|'logotype'} category
  * @returns {void}
  */
 export function renderCategory(mountSelector, category) {
@@ -149,6 +156,8 @@ export function renderCategory(mountSelector, category) {
         stack: p.stack,
         description: p.desc,
         aria: p.aria,
+        mockupScreens: p.mockupScreens,
+        mockupTheme: p.mockupTheme,
       })
     )
     .join('');
@@ -174,6 +183,8 @@ export function renderFeatured(mountSelector) {
         stack: p.stack,
         description: p.desc,
         aria: p.aria,
+        mockupScreens: p.mockupScreens,
+        mockupTheme: p.mockupTheme,
       })
     )
     .join('');

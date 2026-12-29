@@ -49,6 +49,7 @@ const purge = purgecss({
       'work-overlay',
       'mobile-title',
       'work-caption',
+      'project-mockup--securestep',
       // Pills / labels
       'project-switcher',
       'pill',

@@ -17,7 +17,7 @@ import { img, pdf, ICONS, DEMO_LINKS } from '../js/paths.js';
  * @property {string} desc
  * @property {string} imgSrc
  * @property {string} imgAlt
- * @property {"website"|"design"|"logotype"|"archive"} category
+ * @property {"ux"|"website"|"design"|"logotype"|"archive"} category
  * @property {string} routeUrl
  * @property {string} caseUrl
  * @property {string} [liveUrl]
@@ -28,6 +28,139 @@ import { img, pdf, ICONS, DEMO_LINKS } from '../js/paths.js';
 
 /** @type {Project[]} */
 export const projects = [
+  // UX & PRODUCT DESIGN / ATELIER
+  {
+    group: 'atelier',
+    caseId: 'atelier-ux',
+    title: 'Portrait Atelier',
+    stack: 'Product Design | UX | Prototyping',
+    desc: 'A guided portrait consultation that turns complex creative decisions into simple, visual choices.',
+    imgSrc: img('atelier-room-desktop-600.webp'),
+    imgAlt: 'Portrait Atelier room visualiser showing a framed pet portrait in a room',
+    category: 'ux',
+    routeUrl: 'work/atelier/ux',
+    caseUrl: '#case-atelier-ux',
+    demoLinks: [
+      {
+        href: 'https://pet-art.net/portrait-atelier/?lang=en',
+        label: 'Visit Live Application',
+      },
+      {
+        href: 'https://www.figma.com/proto/RmVNtgKiZJJWpiOZMMnYhV/Portrait-Atelier-Wireframes---Desktop?node-id=0-1&t=JiH5VHN792J3lmE3-1',
+        label: 'Desktop Wireframes',
+      },
+      {
+        href: 'https://www.figma.com/proto/iB0JP3SQZ31x9Z988axxU6/Portrait-Atelier-Wireframes---Mobile?node-id=0-1&t=68XmrXLYNyHb7Q2n-1',
+        label: 'Mobile Wireframes',
+      },
+    ],
+    order: 1,
+  },
+  {
+    group: 'ykb',
+    caseId: 'ykb',
+    title: 'YKB Learning Companion',
+    stack: 'UX Research | Interaction Design | Usability Testing',
+    desc: 'Research-led learning prototype that guides professional driver students from worked examples to independent practice.',
+    imgSrc: img('ykb-method-600.webp'),
+    imgAlt: 'Three original Visual Math Wizard prototype screens',
+    category: 'ux',
+    routeUrl: 'work/ykb',
+    caseUrl: '#case-ykb',
+    mockupTheme: 'ykb',
+    mockupScreens: [
+      img('ykb-values-600.webp'),
+      img('ykb-method-600.webp'),
+      img('ykb-practice-600.webp'),
+    ],
+    demoLinks: [
+      {
+        href: 'https://lustrous-taffy-992368.netlify.app/',
+        label: 'Try Tested Prototype',
+      },
+      {
+        href: 'https://www.figma.com/design/MT9Oqu2A68aEc602TDoYA9/Usability-testing-1---High-fidelity-Wirefrmes?node-id=0-1&t=LgiFO8KQuOb0IfAp-1',
+        label: 'View Figma Wireframes',
+      },
+    ],
+    order: 2,
+  },
+  {
+    group: 'securestep',
+    caseId: 'securestep',
+    title: 'SecureStep',
+    stack: 'UX Research | Product Design | Usability Testing',
+    desc: 'A mobile-first cybersecurity guidance prototype for small businesses without dedicated security staff.',
+    imgSrc: img('secure-plan-600.webp'),
+    imgAlt: 'Three original revised SecureStep prototype screens',
+    category: 'ux',
+    routeUrl: 'work/securestep',
+    caseUrl: '#case-securestep',
+    mockupTheme: 'securestep',
+    mockupScreens: [
+      img('secure-check-600.webp'),
+      img('secure-plan-600.webp'),
+      img('secure-detail-600.webp'),
+    ],
+    demoLinks: [
+      {
+        href: 'https://cheery-selkie-708789.netlify.app/',
+        label: 'Try Revised Prototype',
+      },
+      {
+        href: 'https://leafy-fenglisu-51f16e.netlify.app',
+        label: 'View Tested Version',
+      },
+    ],
+    order: 3,
+  },
+  {
+    group: 'atelier',
+    caseId: 'atelier',
+    title: 'Portrait Atelier - Web Application',
+    stack: 'TypeScript | Konva | Supabase',
+    desc: 'A live guided consultation with interactive canvas previews, framing, room visualisation and a private enquiry workflow.',
+    imgSrc: img('atelier-canvas-desktop-600.webp'),
+    imgAlt: 'Portrait Atelier canvas preview and size selection',
+    category: 'website',
+    routeUrl: 'work/atelier',
+    caseUrl: '#case-atelier',
+    demoLinks: [
+      {
+        href: 'https://pet-art.net/portrait-atelier/?lang=en',
+        label: 'Visit Live Application',
+      },
+    ],
+    order: 5,
+  },
+  {
+    group: 'atelier',
+    caseId: 'atelier-design',
+    title: 'Portrait Atelier - UI & Interaction Design',
+    stack: 'UI Design | Interaction Design | Figma',
+    desc: 'A responsive, step-by-step studio experience with clear visual choices and a cohesive premium identity.',
+    imgSrc: img('atelier-home-desktop-600.webp'),
+    imgAlt: 'Portrait Atelier desktop welcome screen',
+    category: 'design',
+    routeUrl: 'work/atelier/design',
+    caseUrl: '#case-atelier-design',
+    demoLinks: [
+      {
+        href: 'https://pet-art.net/portrait-atelier/?lang=en',
+        label: 'Visit Live Application',
+      },
+      {
+        href: 'https://www.figma.com/proto/RmVNtgKiZJJWpiOZMMnYhV/Portrait-Atelier-Wireframes---Desktop?node-id=0-1&t=JiH5VHN792J3lmE3-1',
+        label: 'Desktop Wireframes',
+      },
+      {
+        href: 'https://www.figma.com/proto/iB0JP3SQZ31x9Z988axxU6/Portrait-Atelier-Wireframes---Mobile?node-id=0-1&t=68XmrXLYNyHb7Q2n-1',
+        label: 'Mobile Wireframes',
+      },
+    ],
+    order: 101,
+  },
+
   // WEBSITES
   {
     group: 'lumastays',
@@ -118,7 +251,7 @@ export const projects = [
     desc: 'A custom portfolio bringing design, development, and motion together in one responsive experience.',
     imgSrc: img('site-portfolio-600.webp'),
     imgAlt: 'Portfolio website thumbnail',
-    category: 'website',
+    category: 'archive',
     routeUrl: 'work/portfolio',
     caseUrl: '#case-portfolio',
     liveUrl: 'https://github.com/KatjaTurnsek/portfolio',
@@ -135,9 +268,9 @@ export const projects = [
     group: 'petart',
     caseId: 'petart',
     title: 'Pet Art With Heart - Website',
-    stack: 'Brand Identity | Web Design | SEO',
-    desc: 'Real-business website designed to present portrait commissions clearly and improve online visibility.',
-    imgSrc: img('site-petart-600.webp'),
+    stack: 'Web Development | Accessibility | SEO',
+    desc: 'Live commission website with multilingual content, customer journeys, organic discovery and consent-aware analytics.',
+    imgSrc: img('petart-new-home-desktop-600.webp'),
     imgAlt: 'Pet Art With Heart website thumbnail',
     category: 'website',
     routeUrl: 'work/petart',
@@ -150,7 +283,7 @@ export const projects = [
         icon: ICONS.globe,
       },
     ],
-    order: 50,
+    order: 15,
   },
 
   {
@@ -310,24 +443,26 @@ export const projects = [
     group: 'petart',
     caseId: 'petart-design',
     title: 'Pet Art With Heart - UI Design',
-    stack: 'Web Design | Responsive Prototyping | Figma',
-    desc: 'Art-focused website design that presents portrait commissions clearly across desktop and mobile.',
-    imgSrc: img('card-petart-design-600.webp'),
-    imgAlt: 'Pet Art with Heart design thumbnail',
+    stack: 'Web Design | Information Architecture | Art Direction',
+    desc: 'An artwork-led commercial experience that guides clients from inspiration to a portrait enquiry.',
+    imgSrc: img('petart-new-home-mobile-600.webp'),
+    imgAlt: 'Pet Art with Heart current Figma designs and mobile homepage',
+    mockupTheme: 'petart',
+    mockupScreens: [
+      img('petart-new-wireframes-600.webp'),
+      img('petart-new-home-mobile-600.webp'),
+    ],
     category: 'design',
     routeUrl: 'work/petart/design',
     caseUrl: '#case-petart-design',
     demoLinks: [
       {
-        href: 'http://bit.ly/4nB11O4',
-        label: 'Open In Figma (Desktop)',
-      },
-      {
-        href: 'https://bit.ly/4kmoXlq',
-        label: 'Open In Figma (Mobile)',
+        href: 'https://pet-art.net/',
+        label: 'Visit Live Site',
+        icon: ICONS.globe,
       },
     ],
-    order: 120,
+    order: 107,
   },
 
   {
@@ -410,7 +545,7 @@ export const projects = [
     desc: 'Responsive shopping flow designed to make product discovery, selection, and checkout easy to follow.',
     imgSrc: img('card-rainydays-design-600.webp'),
     imgAlt: 'Rainy Days Figma design thumbnail showing mobile screens',
-    category: 'design',
+    category: 'archive',
     routeUrl: 'work/rainydays/design',
     caseUrl: '#case-rainydays-design',
     demoLinks: [

@@ -11,8 +11,9 @@ import { projects } from '../../data/projects.js';
  */
 
 const SWITCHER_LABELS = {
-  website: 'Web Development',
-  design: 'Web & Interaction Design',
+  ux: 'UX & Product Design',
+  website: 'Front-End Development',
+  design: 'UI & Interaction Design',
   logotype: 'Graphic Design',
 };
 
@@ -111,7 +112,7 @@ function getCaseIdFromSection(section) {
  * @returns {string}
  */
 function getBaseCaseId(caseId = '') {
-  return caseId.replace(/-(design|logotype)$/, '');
+  return caseId.replace(/-(ux|design|logotype)$/, '');
 }
 
 /* ────────────────────────────────────────────────────────────────────────── */
@@ -120,14 +121,17 @@ function getBaseCaseId(caseId = '') {
 
 function siblingVariants(p /** @type {Project} */) {
   const base = getBaseCaseId(p.caseId);
-  const ids = [base, `${base}-design`, `${base}-logotype`];
-  const order = { website: 1, design: 2, logotype: 3 };
+  const ids = [base, `${base}-ux`, `${base}-design`, `${base}-logotype`];
+  const order = { ux: 0, website: 1, design: 2, logotype: 3 };
 
   return projects
     .filter(
       (q) =>
         ids.includes(q.caseId) &&
-        (q.category === 'website' || q.category === 'design' || q.category === 'logotype')
+        (q.category === 'ux' ||
+          q.category === 'website' ||
+          q.category === 'design' ||
+          q.category === 'logotype')
     )
     .sort((a, b) => (order[a.category] ?? 99) - (order[b.category] ?? 99));
 }

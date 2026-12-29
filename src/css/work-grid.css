@@ -70,7 +70,7 @@
 }
 
 .work-item > a::after {
-  content: '';
+  content: "";
   position: absolute;
   z-index: 2;
   inset: 0;
@@ -119,7 +119,7 @@
 }
 
 .mobile-title::before {
-  content: counter(work-card, decimal-leading-zero) ' /';
+  content: counter(work-card, decimal-leading-zero) " /";
   font-family: var(--body-font);
   font-size: 0.65em;
   font-weight: 500;
@@ -129,7 +129,7 @@
 }
 
 .mobile-title::after {
-  content: '\2197';
+  content: "\2197";
   display: inline-block;
   font-family: var(--body-font);
   font-size: 1em;
@@ -235,4 +235,62 @@ p.work-caption {
   .work-columns {
     grid-template-columns: 1fr;
   }
+}
+
+/* Original prototype screens in a matching, lightweight device composition. */
+.project-mockup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3%;
+  width: 100%;
+  height: 100%;
+  padding: 5%;
+  background: #e7eef5;
+}
+.project-mockup--securestep {
+  background: #d7ece7;
+}
+.project-mockup-phone {
+  display: block;
+  width: 28%;
+  height: 82%;
+  overflow: hidden;
+  border: clamp(2px, 0.4vw, 5px) solid #18232b;
+  border-radius: 9% / 5%;
+  background: white;
+  box-shadow: 0 5px 12px #172a3a33;
+}
+.project-mockup-phone:nth-child(2) {
+  width: 34%;
+  height: 95%;
+}
+.work-item .project-mockup-phone img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* Current mobile site paired with the original brand design work. */
+.project-mockup--petart {
+  background: #e9e1d8;
+  gap: 5%;
+}
+.project-mockup--petart .project-mockup-phone:first-child {
+  width: 61%;
+  height: auto;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.work-item .project-mockup--petart .project-mockup-phone:first-child img {
+  height: auto;
+  object-fit: contain;
+}
+.project-mockup--petart .project-mockup-phone:nth-child(2) {
+  width: 30%;
+  height: 95%;
+  border-color: #351b17;
 }

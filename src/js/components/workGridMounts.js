@@ -22,6 +22,9 @@ export function buildWorkGridsIfNeeded() {
     return !!el && el.childElementCount === 0;
   };
 
+  if (document.getElementById('ux-cards') && empty('#ux-cards')) {
+    renderCategory('#ux-cards', 'ux');
+  }
   if (document.getElementById('dev-cards') && empty('#dev-cards')) {
     renderCategory('#dev-cards', 'website');
   }
